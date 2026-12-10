@@ -4,8 +4,8 @@
    ========================================================= */
 
 :root {
-  --gul: #FFC21A;
-  --gul-ljus: #FFD65C;
+  --gul: #FF8A00;
+  --gul-ljus: #FFA940;
   --svart: #0A0A0B;
   --djup: #050506;
   --yta: #131416;
@@ -77,7 +77,7 @@ p { margin: 0 0 1em; }
   transition: translate .15s ease, background .15s ease;
 }
 .knapp:hover { translate: 0 -2px; }
-.knapp--gul { background: var(--gul); color: #000; box-shadow: 0 6px 24px rgba(255, 194, 26, .25); }
+.knapp--gul { background: var(--gul); color: #000; box-shadow: 0 6px 24px rgba(255, 138, 0, .25); }
 .knapp--gul:hover { background: var(--gul-ljus); }
 .knapp--gul::after {
   content: ""; position: absolute; inset: 0;
@@ -129,7 +129,7 @@ p { margin: 0 0 1em; }
 .hero {
   position: relative; overflow: hidden; color: #fff;
   background:
-    radial-gradient(1200px 600px at 85% 20%, rgba(255, 194, 26, .10), transparent 60%),
+    radial-gradient(1200px 600px at 85% 20%, rgba(255, 138, 0, .10), transparent 60%),
     linear-gradient(100deg, rgba(5, 5, 6, .96) 0%, rgba(5, 5, 6, .85) 50%, rgba(5, 5, 6, .55) 100%),
     url("https://i0.wp.com/www.intensivatrafikskolan.se/wp-content/uploads/2022/03/bg-08-free-img.jpg?fit=1920%2C1079&ssl=1") center / cover no-repeat,
     var(--djup);
@@ -146,7 +146,7 @@ p { margin: 0 0 1em; }
 /* ---------- Sidhuvud för undersidor ---------- */
 .sidhero {
   padding: 4rem 0 3.5rem; color: #fff; border-bottom: 1px solid var(--kant);
-  background: radial-gradient(900px 400px at 90% 0%, rgba(255, 194, 26, .10), transparent 60%), var(--djup);
+  background: radial-gradient(900px 400px at 90% 0%, rgba(255, 138, 0, .10), transparent 60%), var(--djup);
 }
 .sidhero p { max-width: 640px; margin: 0; font-size: 1.1rem; color: #b9bdc4; }
 
@@ -161,19 +161,19 @@ p { margin: 0 0 1em; }
 a.kort { display: block; color: inherit; text-decoration: none; }
 a.kort:hover, .paket:hover {
   translate: 0 -6px;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, .6), 0 0 0 1px rgba(255, 194, 26, .25);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, .6), 0 0 0 1px rgba(255, 138, 0, .25);
 }
 .kort-rubrik { font-size: 1.5rem; }
 .sticky-kort { position: sticky; top: calc(var(--sidhuvud-hojd) + 1.5rem); }
 .ikon {
   display: grid; place-items: center; width: 52px; height: 52px; margin-bottom: 1rem;
-  border-radius: 14px; background: rgba(255, 194, 26, .12); font-size: 1.5rem;
+  border-radius: 14px; background: rgba(255, 138, 0, .12); font-size: 1.5rem;
 }
 .las-mer { color: var(--gul); }
 
 /* ---------- Paket och priser ---------- */
 .paket { position: relative; display: flex; flex-direction: column; }
-.paket--popular { border: 2px solid var(--gul); box-shadow: 0 0 0 1px var(--gul), 0 20px 60px rgba(255, 194, 26, .12); }
+.paket--popular { border: 2px solid var(--gul); box-shadow: 0 0 0 1px var(--gul), 0 20px 60px rgba(255, 138, 0, .12); }
 .paket .knapp { justify-content: center; }
 .badge {
   position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
@@ -194,7 +194,7 @@ a.kort:hover, .paket:hover {
 .pristabell tr:last-child td { border-bottom: 0; }
 .pristabell .kop-cell { width: 1%; text-align: right; white-space: nowrap; }
 .kop-lank {
-  padding: .35rem .8rem; border: 1px solid rgba(255, 194, 26, .4); border-radius: 999px;
+  padding: .35rem .8rem; border: 1px solid rgba(255, 138, 0, .4); border-radius: 999px;
   font-size: .85rem; font-weight: 700; text-decoration: none;
 }
 .kop-lank:hover { background: var(--gul); color: #000; }
@@ -205,7 +205,7 @@ a.kort:hover, .paket:hover {
 .steg-nr {
   display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%;
   background: var(--gul); color: #000; font-size: 1.3rem; font-weight: 800;
-  box-shadow: 0 0 0 6px rgba(255, 194, 26, .12);
+  box-shadow: 0 0 0 6px rgba(255, 138, 0, .12);
 }
 
 /* ---------- Bilvägen som fylls när man scrollar ---------- */
@@ -216,7 +216,7 @@ a.kort:hover, .paket:hover {
 }
 .vag-fylld {
   position: absolute; left: 0; right: 0; top: 50%; height: 3px; margin-top: -1.5px;
-  background: var(--gul); box-shadow: 0 0 12px rgba(255, 194, 26, .6);
+  background: var(--gul); box-shadow: 0 0 12px rgba(255, 138, 0, .6);
   transform: scaleX(0); transform-origin: left center;
 }
 .scroll-bil { position: absolute; top: 50%; left: 0; width: 120px; transform: translateY(-50%); pointer-events: none; }
@@ -280,7 +280,7 @@ form input, form textarea, form select {
   font: inherit; color: var(--text); background: #0F1012;
   border: 1px solid var(--kant); border-radius: 10px;
 }
-form input:focus, form textarea:focus, form select:focus { outline: 3px solid rgba(255, 194, 26, .5); border-color: var(--gul); }
+form input:focus, form textarea:focus, form select:focus { outline: 3px solid rgba(255, 138, 0, .5); border-color: var(--gul); }
 .form-meddelande { margin-top: 1rem; padding: 1rem; border-radius: 10px; background: rgba(46, 160, 67, .15); color: #7EE2A0; }
 .karta { width: 100%; height: 360px; border: 0; border-radius: var(--radie); filter: invert(.9) hue-rotate(180deg) grayscale(.3); }
 

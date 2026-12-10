@@ -17,7 +17,7 @@ export function CarShape() {
       <ellipse cx="0" cy="0" rx="34" ry="20" fill="rgba(0,0,0,.45)" />
       {/* strålkastarljus */}
       <path d="M26 -10 L90 -26 L90 26 L26 10 Z" fill="url(#ljus)" />
-      <rect x="-30" y="-15" width="60" height="30" rx="9" fill="#FFC21A" />
+      <rect x="-30" y="-15" width="60" height="30" rx="9" fill="#FF8A00" />
       <rect x="-8" y="-12" width="20" height="24" rx="5" fill="#111214" />
       <rect x="14" y="-11" width="7" height="22" rx="3" fill="#2A2C31" />
       <rect x="-24" y="-11" width="7" height="22" rx="3" fill="#2A2C31" />
@@ -193,7 +193,7 @@ export function RoadLine() {
       <mask id="rita-vag" maskUnits="userSpaceOnUse" x="0" y="0" width="600" height="700">
         <path className="vag-mask" d={d} fill="none" stroke="#fff" strokeWidth="14" />
       </mask>
-      <path className="vag-linje" d={d} fill="none" stroke="#FFC21A" strokeWidth="5" strokeLinecap="round" strokeDasharray="18 16" mask="url(#rita-vag)" />
+      <path className="vag-linje" d={d} fill="none" stroke="#FF8A00" strokeWidth="5" strokeLinecap="round" strokeDasharray="18 16" mask="url(#rita-vag)" />
       <g className="hero-bil"><g transform="scale(.9)"><CarShape /></g></g>
     </svg>
   );
@@ -222,7 +222,7 @@ export function RoadScroll({ steg }) {
           const t = punkter.length === 1 ? 1 : i / (punkter.length - 1);
           const at = Math.max(0, Math.min(0.96, t - 0.02));
           tl.fromTo(p, { opacity: 0.35 }, { opacity: 1, duration: 0.04 }, at);
-          tl.fromTo(p.querySelector(".vag-prick"), { backgroundColor: "#2A2C31", scale: 1 }, { backgroundColor: "#FFC21A", scale: 1.35, duration: 0.04 }, at);
+          tl.fromTo(p.querySelector(".vag-prick"), { backgroundColor: "#2A2C31", scale: 1 }, { backgroundColor: "#FF8A00", scale: 1.35, duration: 0.04 }, at);
         });
       });
       mm.add(reducerad, () => {

@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" role="img" aria-label="Intensiva Trafikskolan">
   <g>
-    <rect x="4" y="4" width="72" height="72" rx="18" fill="#FFC21A"/>
+    <rect x="4" y="4" width="72" height="72" rx="18" fill="#FF8A00"/>
     <rect x="22" y="15" width="36" height="10" rx="3" fill="#111214"/>
     <rect x="22" y="55" width="36" height="10" rx="3" fill="#111214"/>
     <rect x="31" y="19" width="18" height="42" fill="#111214"/>
-    <line x1="40" y1="29" x2="40" y2="53" stroke="#FFC21A" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="5 4"/>
+    <line x1="40" y1="29" x2="40" y2="53" stroke="#FF8A00" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="5 4"/>
   </g>
   <text x="92" y="38" font-family="'Poppins','Segoe UI',Arial,sans-serif" font-size="28" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">INTENSIVA</text>
-  <text x="93" y="62" font-family="'Poppins','Segoe UI',Arial,sans-serif" font-size="16" font-weight="600" fill="#FFC21A" letter-spacing="4.2">TRAFIKSKOLAN</text>
+  <text x="93" y="62" font-family="'Poppins','Segoe UI',Arial,sans-serif" font-size="16" font-weight="600" fill="#FF8A00" letter-spacing="4.2">TRAFIKSKOLAN</text>
 </svg>
