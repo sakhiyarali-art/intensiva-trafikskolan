@@ -80,3 +80,6 @@ export const omdomen = [
 ];
 
 export const kr = (n) => `${n.toLocaleString("sv-SE")} kr`;
+
+/** Sökvägsprefix för bilder i public/ (tomt lokalt, satt på GitHub Pages). */
+export const BAS = process.env.NEXT_PUBLIC_BASE_PATH || "";

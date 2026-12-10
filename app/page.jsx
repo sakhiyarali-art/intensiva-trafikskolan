@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { SplitHeading, SplitLines, Reveal, CountUp, RoadLine, RoadScroll, Magnet } from "@/components/anim";
 import { SectionHead, Korpaket, CTA } from "@/components/Block";
-import { SHOP_LANK, omdomen } from "@/data/content";
+import { SHOP_LANK, omdomen, BAS } from "@/data/content";
 
 
 export default function Start() {
@@ -116,7 +116,7 @@ export default function Start() {
         <Reveal className="container partner">
           <span>I samarbete med</span>
           <a href="https://www.str.se/">
-            <img src="/str-logo.png" alt="STR – Sveriges Trafikutbildares Riksförbund" />
+            <img src={`${BAS}/str-logo.png`} alt="STR – Sveriges Trafikutbildares Riksförbund" />
           </a>
         </Reveal>
       </section>

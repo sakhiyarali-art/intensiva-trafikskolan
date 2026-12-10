@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { kontakt, SHOP } from "@/data/content";
+import { kontakt, SHOP, BAS } from "@/data/content";
 
 export default function Footer() {
   return (
@@ -7,7 +7,7 @@ export default function Footer() {
       <div className="container">
         <div className="grid sidfot-grid">
           <div>
-            <img src="/logo-vit.svg" alt="Intensiva Trafikskolan" className="sidfot-logga" />
+            <img src={`${BAS}/logo-vit.svg`} alt="Intensiva Trafikskolan" className="sidfot-logga" />
             <p>Ta ditt körkort snabbt och smidigt. Kvalitet till låga priser, i samarbete med STR.</p>
           </div>
           <div>

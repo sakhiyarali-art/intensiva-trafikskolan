@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { meny, kontakt, SHOP_LANK } from "@/data/content";
+import { meny, kontakt, SHOP_LANK, BAS } from "@/data/content";
 
 export default function Header() {
   const [oppen, setOppen] = useState(false);
@@ -32,7 +32,7 @@ export default function Header() {
       <header className={`sidhuvud${scrollad ? " sidhuvud--scrollad" : ""}`}>
         <div className="container">
           <Link className="logga" href="/">
-            <img src="/logo-vit.svg" alt="Intensiva Trafikskolan" />
+            <img src={`${BAS}/logo-vit.svg`} alt="Intensiva Trafikskolan" />
           </Link>
           <button className="meny-knapp" aria-label="Meny" aria-expanded={oppen} onClick={() => setOppen(!oppen)}>
             {oppen ? "✕" : "☰"}
